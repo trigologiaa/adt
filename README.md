@@ -1,3 +1,3 @@
 # ADT - Abstract Data Type
 
-Implementations of ADTs in different programming languages.
+ADT implementations in different programming languages
